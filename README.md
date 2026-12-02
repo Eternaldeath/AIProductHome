@@ -30,7 +30,7 @@
 **产品排序策略**：广告商工具（会注明广告商）→ 大型商业工具（如 DeepSeek）→ 其他工具按时间从上至下排列
 
 <details open>
-<summary> <b>更新记录</b> （点击收起） · 📅 2026-11-21</summary>
+<summary> <b>更新记录</b> （点击收起） · 📅 2026-12-02</summary>
 <br/>
 💡 AI Product Home
 
@@ -40,11 +40,11 @@
 
 🛠️ AI Tool
 
-- Twinkle Model：源头中转，主打低价、稳定、高质量；GPT 1折、国模(GLM/DeepSeek/Kimi) 1折、满血 Claude
-- 巨浪 AI：中文模型 API 报价与接入资料网站。读者可以先按模型找到相关服务商，再查看公开报价、计费单位及原始来源
-- openworkbuddy：本机优先、源码开放的 AI 办公工作台
-- PicYep：浏览器端 AI 写真工作室，用文字或参考照片生成逼真头像、全家福、宠物写真、产品图，支持改背景/去物体/扩图和图生视频
-- Pagekin：免费 AI 小说写作软件，面向长篇小说创作者的开源桌面软件
+- agent-qa：用自然语言测试 Web、Android 和 iOS 应用，结合持久化 memidex 记忆、基于运行证据的自改进与 MCP 工具，让编码智能体在修改应用后执行回归检查并查看失败证据
+- 声之帆：面向创作者、品牌与本地化团队的 AI 视频翻译平台
+- Traductor Total：使用人工智能将所有非文字内容——图片、文档——转换为西班牙语
+- TheoremOS：西湖大学 WestlakeNLP 开发的开源数学研究工作台，适合用 Lean 4 做形式化证明、需要复核模型输出的读者
+- AI 编程小产品验证：AI 小产品验证指南，教你做出第一个 vibe coding 商业产品
 - 移除部分失效产品
 
 </details>
@@ -264,6 +264,7 @@
 | [Tura](https://turaai.net/) | 🔓🆓 | 一个面向开发者的本地开源 AI 编程智能体，提供 CLI、TUI、桌面端和可选 Web 界面 【@[Yohjisakamoto](https://github.com/Yohjisakamoto)分享】 |
 | [Cline](https://cline.bot/) | 🔓🆓💰 | 一款开源的 AI Coding Agent |
 | [OpenCode](https://opencode.ai/zh) | 🔓🆓💰 | 一款开源的 AI Coding Agent |
+| [agent-qa](https://vostride.com) | 🔓🆓 | 用自然语言测试 Web、Android 和 iOS 应用，结合持久化 memidex 记忆、基于运行证据的自改进与 MCP 工具，让编码智能体在修改应用后执行回归检查并查看失败证据 【@[pranshuchittora](https://github.com/pranshuchittora) 分享】 |
 
 # AI IDE
 
@@ -454,7 +455,8 @@
 | [SeamlessM4T](https://github.com/facebookresearch/seamless_communication) | ✈️🆓 | 一款 Mate 推出的 AI 翻译模型，有在线 [Demo](https://seamless.metademolab.com/) |
 | [Manga Translator](https://www.mangatranslate.com/zh-CN/ai-manga-translator/) | 💰 | 一款企业级漫画翻译和阅读产品。该产品支持 100 多种语言，并将漫画内容翻译成产品提供的所有翻译语言【@[maravillasmontell531](https://github.com/maravillasmontell531) 分享】 |
 | [Doc2X](https://doc2x.noedgeai.com/) | 🆓💰 | NoEdgeAI 推出的 AI 文档处理工具，可将 PDF、扫描件和图片解析为 Word、Markdown、LaTeX，识别公式与表格；支持 PDF/Word 文档翻译，并提供 Zotero 插件及开发者 API【@[circlestarzero](https://github.com/circlestarzero) 分享】 |
-
+| [声之帆](https://voxsail.com) | 🆓💰 | 面向创作者、品牌与本地化团队的 AI 视频翻译平台 【@[goodyorkye](https://github.com/goodyorkye) 分享】|
+| [Traductor Total](https://traductortotal.com/) | 🆓 | 使用人工智能将所有非文字内容——图片、文档——转换为西班牙语 【@[obcl3w](https://github.com/obcl3w) 分享】|
 
 # 数字人
 
@@ -548,9 +550,13 @@
 | [Agent Switchboard](https://aisw.nouo.org/) | 🆓 | 一个本地优先的 AI 编程工具配置档案切换器，支持 Claude Code、Codex CLI 和 OpenCode 【@[xzulab](https://github.com/xzulab)】 |
 | [DSH Studio](https://github.com/Moresyl/dsh-studio) | 🔓 | DeepSeek Harness 跨平台桌面管理器 【@[Moresyl](https://github.com/Moresyl)分享】 |
 | [WorkGround2](https://github.com/KiddPhenix/WorkGround2) | 🔓 | 本地优先（local-first）的 AI 工程工作台，Go 单二进制，把 CLI/TUI、桌面端、IM 机器人（飞书/微信/QQ）接到同一套 agent 内核 |
+| [TheoremOS](https://theoremos.top/) | 🔓🆓 | 西湖大学 WestlakeNLP 开发的开源数学研究工作台，适合用 Lean 4 做形式化证明、需要复核模型输出的读者 【@[LikC1606](https://github.com/LikC1606) 分享】|
+
 
 # 教程
 
 | 产品名称 | 相关信息 | 备注 |
 | ------------------------------------------------------------ | -------- | ---- |
 | [FORMWEFT](https://chenggou1.github.io/fishword/) | 🆓💰 | 提供面向客户跟进、经营报表、知识支持和内容制作的企业 AI 工作台定制，以及实战 FDE 培养 |
+| [AI 编程小产品验证](https://jingxuan-fuye.pages.dev/questions/ai-coding-first-product/) | 🆓 | AI 小产品验证指南，教你做出第一个 vibe coding 商业产品 【@[xiaoyaohou19910610-bit](https://github.com/Eternaldeath/AIProductHome/issues/124) 分享】|
+
