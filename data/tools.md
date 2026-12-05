@@ -1,6 +1,6 @@
 # 精选推荐
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | 赞助商 | 💰 | - 扫码联系，严格审核，虚位以待<br/>- 极速上架（仓库 + 网站）<br>- 专属广告位<br>- 额外宣传 |
 | [ChatGPT](https://openai.com/blog/chatgpt) | ✈️💰 | 推荐理由：OpenAI 推出的对话式 AI 产品，是目前全球最具影响力的 AI 应用，通用问答、写作、编程、多模态能力全面，适合作为大多数人的第一款 AI 产品<br/>⚠️ Open AI 目前有地域限制 |
@@ -11,25 +11,26 @@
 
 # 中转站
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | [CoderPlan](https://coderplan.ai/) | 💰 | 一款兼容 OpenAI 的 API 中继服务，提供对 Claude、GPT-5.5、Gemini 3.1 Pro、DeepSeek V3+R1 和 Grok 模型的统一访问。专为需要在国内直接访问全球 AI 模型而无需 VPN 的中国开发者而设计【@[onepaperbox](https://github.com/onepaperbox) 分享】 |
 | [AI Router](https://ai-router.dev/cn) | 💰 | 面向开发者的独立 OpenAI 兼容 API 服务。可使用个人 API Key 配置 Base URL，并按 Key 查看用量【@[airouter-dev](https://github.com/airouter-dev)分享】 |
-| [TeamoRouter](https://teamorouter.com/) | 💰 | 面向开发者的 AI API 智能路由网关，500+ 模型供应商统一接入，Agentic Routing 自动选择最优通道 【@[kwu18-png](https://github.com/kwu18-png)分享】 |
+| [TeamoRouter](https://teamorouter.com/) | 💰 | 面向开发者的 AI API 网关，一个 Key 调用 Claude、GPT、Gemini、DeepSeek 等模型，兼容 OpenAI / Anthropic / Gemini 协议，可直接接入 Claude Code、Codex 等工具，按量付费 【@[kwu18-png](https://github.com/kwu18-png)分享】 |
 | [DSH API](https://dshapi.icu/) | 💰 | 面向开发者的 AI API 智能路由网关，500+ 模型供应商统一接入，Agentic Routing 自动选择最优通道【@[1261398983](https://github.com/1261398983)分享】 |
 | [MomAPI](https://momapi.link/) | 💰 | 中转站，兼容 OpenAI API，支持 CC Switch 导入；付费按量【@[hermanzhaozzzz](https://github.com/hermanzhaozzzz) 分享】 |
 | [Twinkle Model](https://big-model.smart-agi.com/) | 💰 | 源头中转，主打低价、稳定、高质量；GPT 1折、国模(GLM/DeepSeek/Kimi) 1折、满血 Claude【@[bendangmi](https://github.com/bendangmi) 分享】 |
 | [巨浪 AI](https://jvlangai.com/) | 💰 | 中文模型 API 报价与接入资料网站。读者可以先按模型找到相关服务商，再查看公开报价、计费单位及原始来源【@[2EU55](https://github.com/2EU55) 分享】 |
+| [MartLLM](https://martllm.com/) | 💰 | 一个 API Key 调用文本、图像、视频、音乐和语音模型，通常低于官方标价，兼容 OpenAI 和 Anthropic 接口【@[al-global-tech](https://martllm.com/) 分享】 |
 
 # 充值平台
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | [苏哲AI](https://suzhe.ai/?utm_source=aiproducthome&utm_medium=listing) | 💰 | 面向简中用户的 AI 会员开通平台，提供 ChatGPT、Gemini、Super Duolingo 等会员【@[xinyanghu7](https://github.com/xinyanghu7) 分享】 |
 
 # 搜索引擎
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | [new bing](https://www.bing.com/) | 🧪✈️🆓 | 必应搜索中集成的 chat gpt4 |
 | [Perplexity AI](https://www.perplexity.ai/) | ✈️🆓💰 | 提供类似 new bing 的 AI 检索功能，对检索结果提供数据来源标注 |
@@ -40,7 +41,7 @@
 
 # 底层模型
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | [GPT](https://openai.com/blog/chatgpt) | | OpenAI 公司开发的自然语言处理模型，基于 Pre-trained Transformer 架构，可应用于生成文本，回答问题，对话交互等领域。ChatGPT 就是其中的一个具体应用 |
 | [文心一言](https://yiyan.baidu.com/welcome) | 🧪 🆓 | 百度大模型 |
@@ -73,7 +74,7 @@
 
 > 单模型应用是指基于单个底层模型的商业应用产品，如 ChatGPT 是基于 OpenAI 的 GPT 底层模型
 
-| 产品名称 | 基础模型 | 相关信息 | 备注 |
+| 产品名称 | 基础模型 | 相关信息 | 产品信息 |
 | ------- | -------- | :------: | -- |
 | [ChatGPT](https://openai.com/blog/chatgpt) | GPT 系列 | ✈️💰 | Open AI 推出的基于 GPT 系列的自然语言处理工具<br/>⚠️ Open AI 目前有地域限制 |
 | [Chat With RTX](https://www.nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/) | GPT 系列 | ✈️🆓 | Chat with RTX 是 NVIDIA 开发的一个本地运行的 AI 聊天机器人应用程序 |
@@ -97,7 +98,7 @@
 
 > 多模型应用是指基于多个底层模型的商业应用产品，如 POE 等
 
-| 产品名称 | 基础模型 | 相关信息 | 备注 |
+| 产品名称 | 基础模型 | 相关信息 | 产品信息 |
 | - | - | :-: | - |
 | [DuckDuckGo AI Chat](https://duckduckgo.com/?q=DuckDuckGoia=chat) | ChatGPT Claude | 🧪✈️🆓 | 由著名的匿名搜索引擎 DuckDuckGo 提供的 AI 聊天对话工具，目前提供 GPT4 和 Claude3 等模型 |
 | [Poe](https://poe.com/) | 模型聚合 | ✈️🆓💰 | AI 产品聚合网站，包括 GPT4，chatgpt 等 |
@@ -113,7 +114,7 @@
 
 # 行业大模型
 
-| 产品名称 | 行业 | 相关信息 | 备注 |
+| 产品名称 | 行业 | 相关信息 | 产品信息 |
 | ------ | ---- | :------: | ---- |
 | [CareGPT](https://github.com/WangRongsheng/CareGPT) | 医疗 | 🆓🔓 | CareGPT (关怀GPT)是一个医疗大语言模型，同时它集合了数十个公开可用的医疗微调数据集和开放可用的医疗大语言模型，包含LLM的训练、测评、部署等以促进医疗LLM快速发展 |
 | [百小应](https://ying.baichuan-ai.com/chat) | 医疗 | 🆓 | 百川智能发布的面向医疗领域的 AI 应用 |
@@ -123,7 +124,7 @@
 
 > 开源的 UI，接口等框架（非模型本身开源），利用框架方便地开发出基于模型的商业应用
 
-| 产品名称 | 应用场景 | 相关信息 | 备注 |
+| 产品名称 | 应用场景 | 相关信息 | 产品信息 |
 | ------- | ------- | :------: | --- |
 | [Flutter_chatgpt](https://github.com/bravekingzhang/flutter_chat_box) | APP | ✈️🆓💰 | 基于 ChatGPT API 和 Flutter 开发的 ChatGPT 聊天客户端，支持全平台 |
 | [OpenAgents](https://github.com/xlang-ai/OpenAgents) | 插件 | 🆓🔓 | 来自香港大学、XLang实验室、Sea AI实验室和Salesforce的研究者联合打造了一款用于真实世界生产力工具的开源智能体框架 |
@@ -131,13 +132,13 @@
 
 # MCP
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | ACI.DEV | 🆓 | ACI.dev 是一款用于 AI 智能体工具使用的开源基础架构层。它能为智能体提供意图感知型访问权限（intent-aware access），并且可访问的工具数量超过 600，并具备多租户身份验证、精细权限和动态工具发现等功能 |
 
 # AI 助手
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | -------- | :-----: | -- |
 | 支小宝 | 🆓 | 支付宝发布的 AI 生活管家 APP，各大应用商店均有下载 |
 | [智谱清言](https://chatglm.cn/detail) | 🆓 | 生成式 AI 助手，基于 GLM 模型 |
@@ -152,10 +153,11 @@
 | [Manus](https://manus.im/) | 🆓 | Manus 是一款通用型 AI 助手，能将想法转化为行动：不止于思考，更注重成果。Manus 擅长处理工作与生活中的各类任务，在你安心休息的同时，一切都能妥善完成 |
 | [Prism](https://openai.com/zh-Hans-CN/prism/) | 💰 | openai 原生支持 LaTeX 的免费工作空间，将 GPT‑5.2 无缝融入你的科研写作与协作流程 |
 | [openworkbuddy](https://openworkbuddy.work/) | 💰 | 本机优先、源码开放的 AI 办公工作台【@[CatCatUncle](https://github.com/CatCatUncle) 分享】 |
+| [TipKay](https://www.tipkay.com/) | 🆓 | 给一起做公众号、小红书和店铺内容的同事配好 AI 员工 |
 
 # 代码辅助
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [Copilot](https://github.com/features/copilot) | ✈️🆓💰 | Github 提供的基于 Openai codex 的代码提示功能 |
 | [Codeium](https://codeium.com/) | ✈️🆓💰📥 | 一款开源的 AI 编程助手插件，用于替代 Github Copilot |
@@ -174,24 +176,25 @@
 | [Cline](https://cline.bot/) | 🔓🆓💰 | 一款开源的 AI Coding Agent |
 | [OpenCode](https://opencode.ai/zh) | 🔓🆓💰 | 一款开源的 AI Coding Agent |
 | [agent-qa](https://vostride.com) | 🔓🆓 | 用自然语言测试 Web、Android 和 iOS 应用，结合持久化 memidex 记忆、基于运行证据的自改进与 MCP 工具，让编码智能体在修改应用后执行回归检查并查看失败证据 【@[pranshuchittora](https://github.com/pranshuchittora) 分享】 |
+| [云起 Claude Code](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_aiproducthome) | 💰 | 云起 Claude Code 远程开发电脑，浏览器打开即用，预装 Claude Code 开发环境 【@[guanhanli37-del](https://github.com/guanhanli37-del) 分享】 |
 
 # AI IDE
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | -------------------------------------- | -------------- | ------------------------------------------------------- |
 | [Trae](https://www.trae.ai/) | 🆓💰 | 字节跳动推出的 AI 原生集成开发环境（AI IDE） |
 | [CodeBuddy](https://www.codebuddy.ai/) | 🆓💰 | 腾讯云自研的一款面向开发者的 AI 驱动集成开发环境（IDE） |
 
 # AI 浏览器
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ---------------------------------- | -------------- | -------------------------------------------- |
 | [disco](https://labs.google/disco) | 🧪🆓 | 谷歌构建的实验性的新型浏览器（需申请白名单） |
 | [Tabbit](https://www.tabbit.com/?lang=zh) | 🆓 | 一款美团研发的**永久免费的AI浏览器**，主打AI原生体验，内置大模型能力，能主动帮助用户理解网页、整理信息并完成操作，而非像传统浏览器那样被动展示内容 |
 
 # 模型开发
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | -------------------------------- | :------------: | ------------------------------ |
 | [Bigmodel](https://bigmodel.cn/) | 💰 | 智谱清言大模型开放（开发）平台 |
 
@@ -199,7 +202,7 @@
 
 ## 图像生成
 
-| 产品名称 | 相关信息 | 底层模型 | 备注 |
+| 产品名称 | 相关信息 | 底层模型 | 产品信息 |
 | - | :-: | - | - |
 | [Nano Banana Pro](https://gemini.google/overview/image-generation/) | ✈️🆓💰 | gemini | gemini 图像生成和图片编辑 ai 模型 |
 | [Midjourney](https://www.midjourney.com) | ✈️🆓💰 | - | Midjourney 是一个由同名研究实验室开发的人工智能程式，可根据文本生成图像，也就是大家所说的AI绘画工具，使用者可透过Discord的机器人指令进行操作 |
@@ -231,14 +234,14 @@
 
 ## 色彩搭配
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [huemint](https://huemint.com/) | ✈️🆓 | |
 | [khroma](https://www.khroma.co/) | ✈️🆓 | |
 
 ## 视频生成
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------------------------------------------------------------ | :------: | ------------------------------------------------------------ |
 | [EBsynth](https://ebsynth.com/) | ✈️🆓 | 将原始视频通过 AI 转换风格 |
 | [Runway](https://runwayml.com/) | ✈️🆓💰 | 视频扩展视频，文本生成视频，图片生成视频 |
@@ -255,7 +258,7 @@
 
 ## 角色扮演
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------------------------------------------------ | :------: | ----------------------------------------- |
 | [AI Town](https://github.com/get-convex/ai-town) | ✈️🆓🔓 | 一个虚拟城镇，AI 角色在此居住、聊天和社交 |
 | [虚拟小镇](https://reverie.herokuapp.com/arXiv_Demo/) | ✈️🆓 | 由 AI 驱动的虚拟小镇，上面生活了 25 个智能体<br>📃[Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/pdf/2304.03442v1) |
@@ -265,7 +268,7 @@
 
 ## PPT
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [Beautiful ai](https://www.beautiful.ai/) | 💰 | 用户输入提示，AI 生成 PPT |
 | [Tome](https://beta.tome.app/) | 🆓💰 | 用户输入提示，AI 生成 PPT |
@@ -279,13 +282,13 @@
 
 ## Excel
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [Chat excel](https://chatexcel.com/) | 🆓 | ChatExcel是通过文字聊天实现Excel交互控制的AI辅助工具 |
 
 ## 阅读辅助
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | :-- | :-: | --- |
 | [Scispace](https://typeset.io/) | 🆓💰 | 论文阅读工具，提供了强大的功能，如论文总结，公式解析等 |
 | [Chatdoc](https://chatdoc.com/) | ✈️🆓💰 | ChatDOC 是一个基于 ChatGPT 的文件阅读助手，可以 从 PDF 中快速提取、定位和汇总信息。此外它还支持 word 等格式 |
@@ -300,7 +303,7 @@
 
 ## 视频辅助
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ---------------------------------------- | :------: | ------------------------------------------------------------ |
 | [Bibigpt](https://bibigpt.co/) | ✈️🆓💰 | 1. 基于 ChatGPT 的总结视频内容的工具<br/>2. 支持平台：B 站，抖音，快手，小红书，Youtube |
 | [Glarity](https://glarity.app/zh-CN) | ✈️🆓📥 | 1. 基于 ChatGPT，OpenAI Key，Claude 和 GPT4的总结视频内容的插件<br/>2. 插件平台：Chrome，Edge，Safari，Firefox，Opera<br/>3. 支持平台：YouTube、Google、Twitter，B 站等 |
@@ -308,14 +311,14 @@
 
 ## 思维导图
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [chat mind](https://www.chatmind.tech/) | 🆓💰 | Chatmind是专注于AI生成思维导图的效率工具 |
 | [boardmix 博思白板](https://boardmix.cn/) | 🆓💰 | 一个基于无限画布的多模态AI创作空间，集思维表达，灵感梳理，流程整理，任务管理，素材收集，笔记文档多种创意表达能力于一体。白板独特的AI优势，更可视化地驱动用户进行多模态的Prompt输入，包括文本、图像、网页、音频、视频、代码块等。结合预定义的丰富模板和大模型能力，极大提升团队工作及协作效率 |
 
 ## 文本创作
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [据意查句](https://wantquotes.net/) | 🆓 | 据意查句是一款在线句子查询工具，以清朝官方用语为基础，收录了大量的古诗文、现代名人金句、俗语谚语以及网络用语电视电视剧台词等，并提供了相关的解释和翻译。使用者只需输入大概意思的描述，即可查找相关的句子，非常方便实用 |
 | [反向词典](https://wantwords.net/) | 🆓🔓 | 清华大学推出的根据描述找到适合的词语 |
@@ -341,7 +344,7 @@
 
 ## 智能抠图
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [pixian](https://pixian.ai) | 🆓 | |
 | [experte](https://www.experte.com/background-remover) | 🆓 | |
@@ -350,7 +353,7 @@
 
 ## 原型设计
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ---------------------------------------- | :------: | ------------------------------------------------------------ |
 | [即时 AI](https://js.design/ai-upcoming) | 🧪🆓 | 由文本描述生成可编辑 的原型设计稿 |
 | [美图设计室](https://design.meitu.com/) | 🧪🆓💰 | 提供大量基于设计领域的 AI 功能，如，AI 试衣，AI 海报 ... |
@@ -359,7 +362,7 @@
 
 ## 翻译 AI
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------------------------------------------------------------ | :------: | ------------------------------------------------------------ |
 | [SeamlessM4T](https://github.com/facebookresearch/seamless_communication) | ✈️🆓 | 一款 Mate 推出的 AI 翻译模型，有在线 [Demo](https://seamless.metademolab.com/) |
 | [Manga Translator](https://www.mangatranslate.com/zh-CN/ai-manga-translator/) | 💰 | 一款企业级漫画翻译和阅读产品。该产品支持 100 多种语言，并将漫画内容翻译成产品提供的所有翻译语言【@[maravillasmontell531](https://github.com/maravillasmontell531) 分享】 |
@@ -371,7 +374,7 @@
 
 ## 数字人
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [硅语](https://www.guiji.ai/#/index) | 💰 | |
 | [闪剪](https://shanjian.tv/create) | 💰 | |
@@ -382,7 +385,7 @@
 
 ## 语音音乐
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [Notebooklm](https://notebooklm.google/?location=unsupported) | 🆓 | 基于 Gemini 2.0 打造的一款出色的工具，支持 50 种语言生成播客 |
 | [murf](https://murf.ai/) | 🆓🔓 | |
@@ -396,7 +399,7 @@
 
 ## 换脸
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [deepswap](https://www.deepswap.ai/) | 💰 | |
 | [faceswap](https://faceswap.dev/) | 🆓 | |
@@ -404,13 +407,14 @@
 
 # 金融理财
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------------------------------------------------------------ | :------: | --------------------------------- |
 | [TradingAgents](https://github.com/tauricresearch/tradingagents) | 🆓🔓 | 一款开源的多智能体LLM金融交易框架 |
+| [DisconfirmAI](https://disconfirmai.com/zh) | 🆓 | 一个 AI 投资研究与阅读工具 |
 
 # AI 竞技场
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------------------------------------------------------------ | -------- | ------------------------------------------------------------ |
 | [SuperCLUE](https://github.com/CLUEbenchmark/SuperCLUE) | 🆓 | 通用大模型评分网站，主要针对中文语料 |
 | [AGI-Eval](https://agi-eval.cn/mvp/home) | 🆓 | 由上海交通大学、同济大学等高校联合推出，评测模型在人类认知和问题解决能力上的表现 |
@@ -423,7 +427,7 @@
 
 # 提示工程
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [promptperfect](https://promptperfect.jina.ai/) | ✈️🆓 | 优化你的提示词 |
 | [ShareGPT](https://sharegpt.com/) | ✈️🆓📥 | 一键分享您最疯狂的 ChatGPT 对话 |
@@ -431,13 +435,13 @@
 
 # GPTs
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | --------------------------------------------- | :------: | ------------- |
 | [GPTsApp.io](https://www.gptsapp.io/) | ✈️🆓 | GPTs 应用商店 |
 
 # 其他
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | :-- | :-: | --- |
 | [Roomgpt](https://www.roomgpt.io/) | 🆓 | 室内设计 |
 | [Openai-translator](https://github.com/yetone/openai-translator) | ✈️🆓💰📥 | 基于 chatGPT 4 的划词翻译润色插件 |
@@ -464,7 +468,7 @@
 
 # 教程
 
-| 产品名称 | 相关信息 | 备注 |
+| 产品名称 | 相关信息 | 产品信息 |
 | ------------------------------------------------------------ | -------- | ---- |
 | [FORMWEFT](https://chenggou1.github.io/fishword/) | 🆓💰 | 提供面向客户跟进、经营报表、知识支持和内容制作的企业 AI 工作台定制，以及实战 FDE 培养 |
 | [AI 编程小产品验证](https://jingxuan-fuye.pages.dev/questions/ai-coding-first-product/) | 🆓 | AI 小产品验证指南，教你做出第一个 vibe coding 商业产品 【@[xiaoyaohou19910610-bit](https://github.com/Eternaldeath/AIProductHome/issues/124) 分享】|
