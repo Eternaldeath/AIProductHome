@@ -40,11 +40,11 @@
 
 🛠️ AI Tool
 
-TeamoRouter：产品信息更新，详见产品信息部分
-MartLLM：一个 API Key 调用文本、图像、视频、音乐和语音模型，通常低于官方标价，兼容 OpenAI 和 Anthropic 接口
-TipKay：给一起做公众号、小红书和店铺内容的同事配好 AI 员工
-云起 Claude Code：云起 Claude Code 远程开发电脑，浏览器打开即用，预装 Claude Code 开发环境
-DisconfirmAI：一个 AI 投资研究与阅读工具
+- TeamoRouter（产品信息更新）：面向开发者的 AI API 网关，一个 Key 调用 Claude、GPT、Gemini、DeepSeek 等模型，兼容 OpenAI / Anthropic / Gemini 协议，可直接接入 Claude Code、Codex 等工具，按量付费
+- MartLLM：一个 API Key 调用文本、图像、视频、音乐和语音模型，通常低于官方标价，兼容 OpenAI 和 Anthropic 接口
+- TipKay：给一起做公众号、小红书和店铺内容的同事配好 AI 员工
+- 云起 Claude Code：云起 Claude Code 远程开发电脑，浏览器打开即用，预装 Claude Code 开发环境
+- DisconfirmAI：一个 AI 投资研究与阅读工具
 
 </details>
 
