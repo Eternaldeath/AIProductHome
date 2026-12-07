@@ -298,7 +298,7 @@
 | [Midjourney](https://www.midjourney.com) | ✈️🆓💰 | - | Midjourney 是一个由同名研究实验室开发的人工智能程式，可根据文本生成图像，也就是大家所说的AI绘画工具，使用者可透过Discord的机器人指令进行操作 |
 | [稿定 AI](https://www.gaoding.com/ai) | 🆓💰 | - | 稿定AI是一款国内首个基于ControlNet模型打造的AI绘画产品，是稿定科技多年深耕内容生产领域、并全面拥抱AI的阶段性重要成果 |
 | [迅捷办公 - 一键 AI 绘画](https://www.xunjiepdf.com/aihuihuapc?stzhcjx230721-589056030) | 🆓 | - | 一款本地 AI 绘画工具 |
-| [Stable diffusion](https://stablediffusionweb.com/) | ✈️🆓 | - | Stable Diffusion 是一个文本到图像的潜在扩散模型 |
+| [Yeri AI (原 StableDiffusionWeb)](https://yeri.ai/) | ✈️🆓💰 | - | 原 StableDiffusionWeb.com 品牌升级，独立在线多模型 AI 图像与视频生成平台（含免费提示词库与编辑工具） |
 | [Dell.E2](https://openai.com/product/dall-e-2) | ✈️💰 | DELL | DELL.E2是 Open AI，于2021年1月发布的一款基于文本到图像的生成模型 |
 | [Viz-gpt](https://www.vizgpt.ai/) | ✈️🆓🔓 | GPT | 利用 GPT 的自然语言对话生成数据可视化，这是一个 github 的开源仓库，带有 play ground 在线体验 |
 | [DragGAN](https://github.com/XingangPan/DragGAN) | ✈️🆓🔓 | - | 图像处理的开源工具，比如，你可以使用该产品来使得狗的嘴闭上 |
