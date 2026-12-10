@@ -15,13 +15,11 @@
     <img alt="flag" src="https://img.shields.io/badge/Hub-收集仓库-green?style=for-the-badge">
     <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Eternaldeath/AIProductHome?color=Green&style=for-the-badge">
     <img alt="GitHub forks" src="https://img.shields.io/github/forks/Eternaldeath/AIProductHome?color=green&style=for-the-badge">
-    <a href="https://github.com/Eternaldeath/AIProductHome/commits.atom">
-        <img alt="RSS" src="https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=RSS&logoColor=white">
-    </a>
-</p>
-<p align="center">
     <a href="https://raw.githubusercontent.com/Eternaldeath/AIProductHome/master/img/wechat.jpg">
         <img alt="WeChat" src="https://img.shields.io/badge/%E4%BA%A4%E6%B5%81%E7%BE%A4%20-%20Wechat-blue%3F?style=for-the-badge&logo=wechat&logoColor=white&labelColor=blue">
+    </a>
+    <a href="https://github.com/Eternaldeath/AIProductHome/commits.atom">
+        <img alt="RSS" src="https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=RSS&logoColor=white">
     </a>
 </p>
 
@@ -72,11 +70,11 @@
 | 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | 赞助商 | 💰 | - 扫码联系，严格审核，虚位以待<br/>- 极速上架（仓库 + 网站）<br>- 专属广告位<br>- 额外宣传 |
+| [![./img/WorkBuddy.jpg](./img/WorkBuddy.jpg)](https://curl.qcloud.com/pe0sRRQw) | 💰 | 全场景 AI 办公工作台，团队旗舰版低至 198 元/月 |
 | [ChatGPT](https://openai.com/blog/chatgpt) | ✈️💰 | 推荐理由：OpenAI 推出的对话式 AI 产品，是目前全球最具影响力的 AI 应用，通用问答、写作、编程、多模态能力全面，适合作为大多数人的第一款 AI 产品<br/>⚠️ Open AI 目前有地域限制 |
 | [DeepSeek](https://www.deepseek.com/) | 🆓 | 推荐理由：深度求索（DeepSeek）自主研发的大语言模型智能助手，**免费使用**，推理与代码能力强，是国内用户低门槛体验顶尖大模型的首选 |
 | [Cursor](https://www.cursor.so/) | 🆓 | 推荐理由：基于大模型的新一代 AI 代码编辑器，具备极强的代码生成与续写能力，只需描述需求即可生成整套代码，是目前最受欢迎的 AI 编程工具之一 |
 | [Perplexity AI](https://www.perplexity.ai/) | ✈️🆓💰 | 推荐理由：AI 搜索引擎的代表产品，对检索结果提供数据来源标注，答案可追溯，适合用于调研、查证与深度阅读 |
-| [Midjourney](https://www.midjourney.com) | ✈️🆓💰 | 推荐理由：业界顶尖的 AI 绘画工具，可根据文本生成高质量图像，是 AI 视觉创作领域的标杆产品 |
 
 # 其他资源
 
