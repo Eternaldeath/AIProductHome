@@ -65,12 +65,39 @@
      <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=Eternaldeath/AIProductHome&type=Date" />
 </picture>
 
+<!-- Gold Sponsor Banner Above Preferred List -->
+<table cellpadding="0" cellspacing="0" style="margin: 16px auto 0 auto; border-collapse: collapse; max-width: 900px; display: block;">
+  <tr>
+    <td width="50%" style="padding: 12px 12px;">
+      <a href="https://curl.qcloud.com/pe0sRRQw" target="_blank">
+        <img src="./img/WorkBuddy.jpg" width="300"
+             style="max-width: 100%; display: block; margin: 0 auto;"
+             alt="WorkBuddy Sponsor">
+        <div style="padding: 8px 0; color: #000000;
+                    font-size: 13px; text-align: center;">
+          【腾讯云】WorkBuddy 全场景 AI 办公工作台，团队旗舰版低至198元/月
+        </div>
+      </a>
+    </td>
+    <td width="50%" style="padding: 12px 12px;">
+      <a href="https://curl.qcloud.com/pe0sRRQw" target="_blank">
+        <img src="./img/智能体.png" width="300"
+             style="max-width: 100%; display: block; margin: 0 auto;"
+             alt="WorkBuddy Sponsor">
+        <div style="padding: 8px 0; color: #000000;
+                    font-size: 13px; text-align: center;">
+          【腾讯云】智能体开发平台ADP，构建、分发、治理企业级 Agent，一站式开启智能体生产力。
+        </div>
+      </a>
+    </td>
+  </tr>
+</table>
+
 # 🏅 精选推荐
 
 | 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | 赞助商 | 💰 | - 扫码联系，严格审核，虚位以待<br/>- 极速上架（仓库 + 网站）<br>- 专属广告位<br>- 额外宣传 |
-| [![./img/WorkBuddy.jpg](./img/WorkBuddy.jpg)](https://curl.qcloud.com/pe0sRRQw) | 💰 | 全场景 AI 办公工作台，团队旗舰版低至 198 元/月 |
 | [ChatGPT](https://openai.com/blog/chatgpt) | ✈️💰 | 推荐理由：OpenAI 推出的对话式 AI 产品，是目前全球最具影响力的 AI 应用，通用问答、写作、编程、多模态能力全面，适合作为大多数人的第一款 AI 产品<br/>⚠️ Open AI 目前有地域限制 |
 | [DeepSeek](https://www.deepseek.com/) | 🆓 | 推荐理由：深度求索（DeepSeek）自主研发的大语言模型智能助手，**免费使用**，推理与代码能力强，是国内用户低门槛体验顶尖大模型的首选 |
 | [Cursor](https://www.cursor.so/) | 🆓 | 推荐理由：基于大模型的新一代 AI 代码编辑器，具备极强的代码生成与续写能力，只需描述需求即可生成整套代码，是目前最受欢迎的 AI 编程工具之一 |
