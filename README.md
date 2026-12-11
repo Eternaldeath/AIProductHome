@@ -416,6 +416,7 @@
 | [秘塔写作猫](https://xiezuocat.com/) | 🆓 | 集AI写作、多人协作、文本校对、改写润色、自动配图等功能为一体AI Native内容创作平台 |
 | [copydone](http://copyai.cn/) | 💰 | AI营销内容创作 |
 | [周报通](https://zhoubaotong.com/zh) | 🆓 | 简单描述工作内容帮你生成完整周报 |
+| [HumanPen / 全稿通](https://humanpen.net/?utm_source=github_awesome&utm_medium=awesome-list&utm_campaign=AIProductHome) | ✈️🆓💰 | 整份 DOCX/PPTX 原文改写（含阿拉伯语在内 35 语；原文改写≠机翻），保留排版、表格与引用；开源 Agent Skill：[humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)。披露：提交者 affiliated with HumanPen |
 | [Wordtune](https://www.wordtune.com/) | ✈️🆓 | Wordtune是终极的人工智能写作工具，可以改写和改写你的写作！获取人工智能建议，立即改进您所写的一切 |
 | [Copy ai](https://www.copy.ai/) | 🆓💰 | Copy.ai是一款人工智能文案 |
 | [jenni](https://jenni.ai/) | ✈️🆓💰 | 人工智能写作助手 |
