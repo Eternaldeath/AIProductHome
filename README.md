@@ -71,7 +71,7 @@
     <td width="50%" style="padding: 12px 12px;">
       <a href="https://curl.qcloud.com/pe0sRRQw" target="_blank">
         <img src="./img/WorkBuddy.jpg" width="300"
-             style="max-width: 100%; display: block; margin: 0 auto;"
+             align="center"
              alt="WorkBuddy Sponsor">
         <div style="padding: 8px 0; color: #000000;
                     font-size: 13px; text-align: center;">
@@ -82,7 +82,7 @@
     <td width="50%" style="padding: 12px 12px;">
       <a href="https://curl.qcloud.com/pe0sRRQw" target="_blank">
         <img src="./img/智能体.png" width="300"
-             style="max-width: 100%; display: block; margin: 0 auto;"
+             align="center"
              alt="WorkBuddy Sponsor">
         <div style="padding: 8px 0; color: #000000;
                     font-size: 13px; text-align: center;">
