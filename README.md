@@ -71,7 +71,7 @@
     <td width="50%" align="center" valign="middle" style="padding: 15px;">
       <a href="https://curl.qcloud.com/pe0sRRQw" target="_blank">
         <img src="./img/WorkBuddy.jpg" width="70%" style="border-radius: 8px; display: block;">
-        <div style="padding: 8px 0; color: #000000; font-size: 13px; text-align: center;">
+        <div style="padding: 8px 0; color: #000000; font-size: 9px; text-align: center;">
           【腾讯云】WorkBuddy 全场景 AI 办公工作台，团队旗舰版低至198元/月
         </div>
       </a>
@@ -79,7 +79,7 @@
     <td width="50%" align="center" valign="middle" style="padding: 15px;">
       <a href="https://curl.qcloud.com/pe0sRRQw" target="_blank">
         <img src="./img/智能体.png" width="70%" style="border-radius: 8px; display: block;">
-        <div style="padding: 8px 0; color: #000000; font-size: 13px; text-align: center;">
+        <div style="padding: 8px 0; color: #000000; font-size: 9px; text-align: center;">
           【腾讯云】智能体开发平台ADP，一站式开启智能体生产力。
         </div>
       </a>
