@@ -73,7 +73,7 @@
         <img src="./img/WorkBuddy.jpg" width="70%" style="border-radius: 8px; display: block;">
       </a>
       <div style="padding: 8px 0; color: #000000; text-align: center;">
-        <font size="2">【腾讯云】WorkBuddy 全场景 AI 办公工作台，团队旗舰版低至198元/月</font>
+        <small>【腾讯云】WorkBuddy 全场景 AI 办公工作台，团队旗舰版低至198元/月</small>
       </div>
     </td>
     <td width="50%" align="center" valign="middle" style="padding: 15px;">
@@ -81,7 +81,7 @@
         <img src="./img/智能体.png" width="70%" style="border-radius: 8px; display: block;">
       </a>
       <div style="padding: 8px 0; color: #000000; text-align: center;">
-        <font size="2">【腾讯云】智能体开发平台ADP，一站式开启智能体生产力。</font>
+        <small>【腾讯云】智能体开发平台ADP，一站式开启智能体生产力。</small>
       </div>
     </td>
   </tr>
