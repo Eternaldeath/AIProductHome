@@ -28,7 +28,7 @@
 **产品排序策略**：广告商工具（会注明广告商）→ 大型商业工具（如 DeepSeek）→ 其他工具按时间从上至下排列
 
 <details open>
-<summary> <b>更新记录</b> （点击收起） · 📅 2026-12-05</summary>
+<summary> <b>更新记录</b> （点击收起） · 📅 2026-12-12</summary>
 <br/>
 💡 AI Product Home
 
@@ -38,11 +38,12 @@
 
 🛠️ AI Tool
 
-- TeamoRouter（产品信息更新）：面向开发者的 AI API 网关，一个 Key 调用 Claude、GPT、Gemini、DeepSeek 等模型，兼容 OpenAI / Anthropic / Gemini 协议，可直接接入 Claude Code、Codex 等工具，按量付费
-- MartLLM：一个 API Key 调用文本、图像、视频、音乐和语音模型，通常低于官方标价，兼容 OpenAI 和 Anthropic 接口
-- TipKay：给一起做公众号、小红书和店铺内容的同事配好 AI 员工
-- 云起 Claude Code：云起 Claude Code 远程开发电脑，浏览器打开即用，预装 Claude Code 开发环境
-- DisconfirmAI：一个 AI 投资研究与阅读工具
+- CorpusIQ：商业数据 MCP 服务器。连接 40 多个商业系统
+- Super Agent：一个常驻在线的 AI 智能体，帮你在所有电脑上调度 Claude Code 或 Codex 干活。在网页、手机、微信或 Telegram 里发需求，它把任务交给合适的机器人和电脑，做完向你汇报
+- Muffin Aurora：在线 AI 绘图和改图工具
+- Imagera：并排使用多款主流图片和视频模型，生成和编辑图片、视频，并提供配音、声音克隆和音乐生成
+- AI秒记账：微信小程序。基于 AI 的多人共用记账软件
+- 清理大量失效产品
 
 </details>
 
@@ -124,7 +125,6 @@
 | [AI Router](https://ai-router.dev/cn) | 💰 | 面向开发者的独立 OpenAI 兼容 API 服务。可使用个人 API Key 配置 Base URL，并按 Key 查看用量【@[airouter-dev](https://github.com/airouter-dev)分享】 |
 | [TeamoRouter](https://teamorouter.com/) | 💰 | 面向开发者的 AI API 网关，一个 Key 调用 Claude、GPT、Gemini、DeepSeek 等模型，兼容 OpenAI / Anthropic / Gemini 协议，可直接接入 Claude Code、Codex 等工具，按量付费 【@[kwu18-png](https://github.com/kwu18-png)分享】 |
 | [DSH API](https://dshapi.icu/) | 💰 | 面向开发者的 AI API 智能路由网关，500+ 模型供应商统一接入，Agentic Routing 自动选择最优通道【@[1261398983](https://github.com/1261398983)分享】 |
-| [MomAPI](https://momapi.link/) | 💰 | 中转站，兼容 OpenAI API，支持 CC Switch 导入；付费按量【@[hermanzhaozzzz](https://github.com/hermanzhaozzzz) 分享】 |
 | [Twinkle Model](https://big-model.smart-agi.com/) | 💰 | 源头中转，主打低价、稳定、高质量；GPT 1折、国模(GLM/DeepSeek/Kimi) 1折、满血 Claude【@[bendangmi](https://github.com/bendangmi) 分享】 |
 | [巨浪 AI](https://jvlangai.com/) | 💰 | 中文模型 API 报价与接入资料网站。读者可以先按模型找到相关服务商，再查看公开报价、计费单位及原始来源【@[2EU55](https://github.com/2EU55) 分享】 |
 | [MartLLM](https://martllm.com/) | 💰 | 一个 API Key 调用文本、图像、视频、音乐和语音模型，通常低于官方标价，兼容 OpenAI 和 Anthropic 接口【@[al-global-tech](https://martllm.com/) 分享】 |
@@ -158,7 +158,6 @@
 | [huatuoGPT](https://www.huatuogpt.cn/) | 🧪🆓 | 香港中文大学（深圳）和深圳市大数据研究院所在的王本友教授团队训练并开源了一个新的医疗大模型 <br>🏭 [HuatuoGPT](https://github.com/FreedomIntelligence/HuatuoGPT) |
 | [火山引擎 - 机器学习平台](https://www.volcengine.com/product/ml-platform) | 🆓💰 | 字节跳动开发的云原生机器学习平台 |
 | [Claude](https://claude.ai/) | 🧪✈️🆓💰 | Anthropic 公司开发的 AI 聊天工具<br/>⚠️ Claude 目前仅限美国和英国使用 |
-| [ChatLaw](https://www.chatlaw.cloud/) | 🆓🔓 | 北大团队发布的中文法律大模型落地产品ChatLaw，为大众提供普惠法律服务<br/>🏭 [ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw) |
 | [WormGPT](https://wormgpt.ai/) | ✈️💰 | 一款用来编写恶意软件和执行非法用途的类 ChatGPT 产品 |
 | [MiLM-6B](https://github.com/XiaoMi/MiLM-6B) | 🆓 | 一款小米开发的大规模预训练语言模型 |
 | [豆包](https://www.doubao.com/chat/2694826498) | 🧪🆓 | 一款字节跳动开发的聊天 AI |
@@ -188,13 +187,9 @@
 | [ChatGPT 中文在线](https://codenews.cc/chatgpt) | GPT 系列 | 🆓 | 基于 ChatGLM 模型的工具<br/>⚠️ 测试结果为 ChatGLM 模型而非 ChatGPT 模型 |
 | [ChatX](https://apps.apple.com/us/app/chatx-ai-chat-client/id6446304087) | GPT 系列 | 🆓💰 | 一款基于苹果系统的 AI 客户端（iosmac），目前支持 ChatGPT3.5/4 |
 | [Helper](https://helper.im/#/) | GPT 系列 | 💰 | 基于 ChatGPT 的客户端工具 |
-| [Chat GPT Demo](https://chatgptdemo.net/zh-hans) | GPT 4 | ✈️🆓 | 基于 ChatGPT 4 API 的工具，允许用户免费使用，无需登录 |
 | [Freegpt](https://freegpt.cc/) | GPT 3.5 | ✈️🆓 | 基于 ChatGPT 3.5 API 的工具 |
-| [GPT-2 Output Detector](https://openai-openai-detector--5smxg.hf.space/) | GPT 2 | ✈️🆓 | 反 GPT-2 的工具，输入文本，判断该文本由 AI 生成的概率 |
 | [Stockai](https://stockai.trade/) | GPT 系列 | 🆓 | 基于 ChatGPT API 的选股工具 |
-| [ChatGPT 镜像网站](https://c.aalib.net/tool/chatgpt/) | GPT 系列 | 🆓 | 一个提供大量基于 ChatGPT API 工具的导航网站 |
 | [Awesome Free ChatGPT](https://github.com/LiLittleCat/awesome-free-chatgpt) | GPT 系列 | ✈️🆓🔓 | 一个提供大量基于 ChatGPT API 工具的开源仓库 |
-| [免费ChatGPT网站列表](https://github.com/xxxily/hello-ai/blob/main/home/FreeChatGPTSiteList.md) | GPT 系列 | ✈️🆓🔓 | 一个提供大量基于 ChatGPT API 工具的开源仓库 |
 | [Meta AI](https://www.meta.ai/) | Llama 3 | ✈️🆓 | 由 Meta 公司发布的，基于 Llama 3 模型，提供文生文和文生图功能 |
 | [知乎直答](https://zhida.zhihu.com/) | 知海图 | 🆓 | 知乎直答是基于知海图大模型开发的产品 |
 | [Grok](https://x.com/i/grok) | Grok | 🆓 | Grok 是基于 Grok-n 语言模型的产品，具有最先进的推理能力。由推特（X）推出 |
@@ -242,6 +237,7 @@
 | 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | ACI.DEV | 🆓 | ACI.dev 是一款用于 AI 智能体工具使用的开源基础架构层。它能为智能体提供意图感知型访问权限（intent-aware access），并且可访问的工具数量超过 600，并具备多租户身份验证、精细权限和动态工具发现等功能 |
+| [CorpusIQ](https://www.corpusiq.io/?utm_source=github&utm_medium=referral&utm_campaign=awesome-list) | 🆓💰 | 商业数据 MCP 服务器。连接 40 多个商业系统【@[Ben-Home](https://github.com/Ben-Home) 分享】  |
 
 # AI 助手
 
@@ -253,9 +249,7 @@
 | [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | ✈️🆓🔓 | 面向金融领域的开源 GPT 模型，可以部署在自己的电脑上 |
 | [FinChat](https://finchat.io/) | ✈️🆓 | 面向投资者的 ChatGPT |
 | [豆包桌面版](https://www.doubao.com/download/desktop) | 🆓 | 字节跳动推出的 AI 助手，全面赋能日常生活应用，包括 AI 翻译，AI 搜索，AI 伴读等 |
-| [RoleD](https://roled.lingj.net/login) | 🆓 | 一款基于 ChatGPT 的角色聊天工具 |
 | [Character.ai](https://beta.character.ai/) | ✈️🆓💰 | 基于基于神经语言模型的聊天机器人，特点是它可以学习某个具体领域或人物来和你对话，比如你可以和马斯克的 AI 机器人对话 |
-| [Realchar.ai](https://realchar.ai/) | 🆓🔓 | 一款端到端开源人工智能伴侣，其中的特色功能是可以获取实时的背景信息 |
 | [Minimaxi](https://minimaxi.com/) | | MiniMax 自主研发了不同模态的通用大模型，其中包括万亿参数的 MoE 文本大模型、语音大模型以及图像大模型。基于不同模态的通用大模型，MiniMax 推出生产力工具海螺AI、沉浸式AI内容社区星野等原生应用。MiniMax 开放平台为企业和开发者提供安全、灵活、可靠的 API 服务，助力快速搭建 AI 应用 |
 | [Manus](https://manus.im/) | 🆓 | Manus 是一款通用型 AI 助手，能将想法转化为行动：不止于思考，更注重成果。Manus 擅长处理工作与生活中的各类任务，在你安心休息的同时，一切都能妥善完成 |
 | [Prism](https://openai.com/zh-Hans-CN/prism/) | 💰 | openai 原生支持 LaTeX 的免费工作空间，将 GPT‑5.2 无缝融入你的科研写作与协作流程 |
@@ -284,6 +278,7 @@
 | [OpenCode](https://opencode.ai/zh) | 🔓🆓💰 | 一款开源的 AI Coding Agent |
 | [agent-qa](https://vostride.com) | 🔓🆓 | 用自然语言测试 Web、Android 和 iOS 应用，结合持久化 memidex 记忆、基于运行证据的自改进与 MCP 工具，让编码智能体在修改应用后执行回归检查并查看失败证据 【@[pranshuchittora](https://github.com/pranshuchittora) 分享】 |
 | [云起 Claude Code](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_aiproducthome) | 💰 | 云起 Claude Code 远程开发电脑，浏览器打开即用，预装 Claude Code 开发环境 【@[guanhanli37-del](https://github.com/guanhanli37-del) 分享】 |
+| [Super Agent](https://super-agent.team/) | 🆓💰 | 一个常驻在线的 AI 智能体，帮你在所有电脑上调度 Claude Code 或 Codex 干活。在网页、手机、微信或 Telegram 里发需求，它把任务交给合适的机器人和电脑，做完向你汇报 【@[dxt0626](https://github.com/dxt0626) 分享】|
 
 # AI IDE
 
@@ -323,7 +318,6 @@
 | [ChatAvatar](https://hyperhuman.deemos.com/) | 🆓💰 | - | 一款通过对话生成 3D 人像的产品 |
 | [SDXL Turbo](https://sdxlturbo.ai/) | ✈️🆓 | - | 输入提示词，快速生成对应的图画，**目前仅支持英文** |
 | [Craiyon](https://www.craiyon.com/) | ✈️🆓💰 | - | AI 艺术生成器，被称为 DALL·E mini，其特点在于生成的速度极快，达到了秒级 |
-| [Photoshot](https://photoshot.app/) | ✈️🆓 | - | AI 头像生成器 |
 | [AI字体模型市场](https://www.ai.zitijia.com/list/1) | 🆓💰 | - | 由 AI 生成的字体样式 |
 | [CodeFormer](https://huggingface.co/spaces/sczhou/CodeFormer) | ✈️🆓📃 | - | 由南洋理工提出的，基于 Transformer 的预测网络的模糊图片修复技术及应用实现<br/>[论文链接](https://shangchenzhou.com/projects/CodeFormer/#abstract) |
 | [AI Comic Factory](https://aicomicfactory.com/) | 🆓💰 | - | 利用 AI 生成漫画 |
@@ -332,12 +326,13 @@
 | [AI Image Bg](https://aiimagebg.com/zh) | 💰 | - | 利用AI技术增强照片、生成精美艺术作品并专业移除背景【[@lcsy001](https://github.com/lcsy001) 分享】 |
 | [Banana Pro](https://www.banana-pro.com/) | 💰 | - | 一个集成图像生成、视频生成与提示词优化的 AI 创作平台，支持图生图/文生图、结果画廊管理与批量下载，帮助用户更快产出高质量素材 |
 | [AutoFigure](https://github.com/ResearAI/AutoFigure) | 🆓🔓 | - | AutoFigure 是一个智能系统，它利用大型语言模型 (LLM) 进行迭代改进，从文本描述或研究论文中生成高质量的科学图表 |
-| [AI Image Lab](https://aiimagelab.art/) | 🆓💰 | - | 免费AI图片生成器，提供8大分类提示词库，支持4K高质量输出【@[Lautitia](https://github.com/Lautitia) 分享】 |
 | [Image Prompt Generator](https://github.com/Eternaldeath/AIProductHome/issues/38) | 🆓 | - | 免费 AI 图像提示词生成器和提示词库【@[xianyu110](https://github.com/xianyu110) 分享】 |
 | [Gptimage2](https://gptimage2.asia/) | 🆓 | - | AI 图像生成器、创意 AI、设计工具、营销【@[xianyu110](https://github.com/xianyu110) 分享】 |
 | [Vivify GPT Image 2.5](https://vivify.video/zh/models/gpt-image-2-5) | 💰 | GPT Image | 在浏览器中使用 GPT Image 2.5 生成图片或按文字指令编辑参考图，适合制作产品图、海报与社交媒体素材 |
 | [LayerGrab](https://layergrab.com) | 🆓💰 | - | AI 图片转图层工具，把一张图拆成可编辑的命名图层并补全被遮挡的背景，可导出 PNG/PSD，也能只提取你指名的一个元素 【@[stimQQ](https://github.com/stimQQ) 分享】|
 | [PicYep](https://picyep.com/zh) | 🆓💰 | 多模型 | 浏览器端 AI 写真工作室，用文字或参考照片生成逼真头像、全家福、宠物写真、产品图，支持改背景/去物体/扩图和图生视频 |
+| [Muffin Aurora](https://aimg.imufeng.cn/) | 💰 | - | 在线 AI 绘图和改图工具【 @[i-mufeng](https://github.com/i-mufeng) 分享】 |
+| [Imagera](https://imagera.ai) | 💰 | - | 并排使用多款主流图片和视频模型，生成和编辑图片、视频，并提供配音、声音克隆和音乐生成【@ [alexadams6ix](https://github.com/alexadams6ix) 分享】 |
 
 ## 色彩搭配
 
@@ -361,7 +356,6 @@
 | [ArcReel](https://github.com/ArcReel/ArcReel) | 🆓🔓 | AI Agent 驱动的开源视频生成工作台 — 小说→角色/场景/道具设计→剧本→分镜图→视频，跨镜头角色与场景一致 |
 | [ZOOOP](https://zooop.ai/) | 🆓 | 一个 AI 原生的影视创作工作站与创作平台，集图像 / 视频 / 音频生成、配方模板、用于分镜的生成式无限画布、对口型于一体，并聚合多家主流 AI 模型，覆盖从分镜到成片的创作流程【@[dayinji](https://github.com/dayinji) 分享】 |
 | [Pilio](https://pilio.ai/zh) | 🆓💰 | AI 模型搞定图片生成、视频创作和后期处理【@[GargantuaX](https://github.com/GargantuaX) 分享】 |
-| [pitchboom](https://pitchboom.io) | 🆓💰 | 粘贴你的产品页面或两行简介。pitchboom 会为你撰写脚本、生成分镜、配上旁白和音乐制作成动画，并针对各平台信息流进行适配剪辑 【@[arseneHuot](https://github.com/arseneHuot) 分享】|
 
 ## 角色扮演
 
@@ -378,9 +372,7 @@
 | 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
 | [Beautiful ai](https://www.beautiful.ai/) | 💰 | 用户输入提示，AI 生成 PPT |
-| [Tome](https://beta.tome.app/) | 🆓💰 | 用户输入提示，AI 生成 PPT |
 | [Chat ppt](https://chat-ppt.com/) | 🧪🆓 | 用户输入提示，AI 生成 PPT |
-| [landppt](https://landppt.pages.dev/) | 🆓🔓 | 一个基于LLM的演示文稿生成平台，能够自动将文档内容转换为专业的PPT演示文稿。平台支持多种AI模型，提供丰富的模板和样式选择，让用户能够创建高质量的演示文稿 |
 | [美图 AI PPT](https://design.meitu.com/ppt/) | 🆓 | 用户输入提示，AI 生成 PPT |
 | [Mindshow](https://mindshow.fun/#/home) | 🆓💰 | 用户输入提示，AI 生成 PPT |
 | [MotionGo](http://motion.yoo-ai.com/) | 🆓💰 | 用户输入提示，AI 生成 PPT |
@@ -414,7 +406,6 @@
 | ---------------------------------------- | :------: | ------------------------------------------------------------ |
 | [Bibigpt](https://bibigpt.co/) | ✈️🆓💰 | 1. 基于 ChatGPT 的总结视频内容的工具<br/>2. 支持平台：B 站，抖音，快手，小红书，Youtube |
 | [Glarity](https://glarity.app/zh-CN) | ✈️🆓📥 | 1. 基于 ChatGPT，OpenAI Key，Claude 和 GPT4的总结视频内容的插件<br/>2. 插件平台：Chrome，Edge，Safari，Firefox，Opera<br/>3. 支持平台：YouTube、Google、Twitter，B 站等 |
-| [aiMakeVideo](https://www.summarize.tech/) | 💰 | 一站式 AI 视频与图片创作工作台，同一界面切换文生视频 / 图生视频 / 图生图，支持 Seedance 2.5、MiniMax H3 等模型；另有 10 个热门玩法模板页，上传一张照片即可生成 15 秒竖屏视频，无需编写提示词；提供 9 种语言界面【@[tumingguang-svg](https://github.com/tumingguang-svg) 分享】 |
 
 ## 思维导图
 
@@ -443,7 +434,6 @@
 | [GPT Academic](https://github.com/binary-husky/gpt_academic) | ✈️🆓🔓 | 提供论文润色等功能 |
 | [AI简历-求职帮手](https://ai-tools.cn/resume) | 🆓💰 | 新一代在线AI简历工具，制作高质量简历【 [@itLeeyw](https://github.com/itLeeyw) 分享】 |
 | [Elegantresume](https://www.elegantresume.pro/) | 🆓 | 一款在线制作简历的网站，提供非常专业化的简历模板，且集成了 OpenAI |
-| [PostForgeHub](https://postforgehub.com/) | 🆓💰 | 一款人工智能驱动的工具，可在几秒钟内将博客文章、视频或播客转换为 50 多个针对 Instagram、LinkedIn、Twitter 和 Facebook 等平台优化的社交媒体帖子【[@PostForgeHub](https://postforgehub.com/) 分享】 |
 | [JadeAI](https://jadeai.cturing.cn/en) | 🆓 | **AI 驱动的智能简历生成器**。拖拽编辑、实时 AI 优化、50 套专业模板、多格式导出，轻松打造高质量简历【@[LingyiChen-AI](https://github.com/LingyiChen-AI) 分享】 |
 | [Aural](https://aural-ai.com/) | 🔓🆓 | 可自托管的开源 AI 面试平台，支持语音、文字和视频面试、自适应追问、结构化评分报告、代码编辑器、白板、多语言界面与 OpenAI 兼容模型，适合面试练习、招聘筛选和团队培训【@[1146345502](https://github.com/1146345502)提供】 |
 | [ORANO](https://oranoai.com/) | 🆓💰 | 将收藏的 Reels、TikTok、YouTube 视频、文章和 PDF 整理成可搜索的摘要、要点和分步计划【@[manuvamp](https://github.com/manuvamp) 分享】 |
@@ -465,7 +455,6 @@
 | [即时 AI](https://js.design/ai-upcoming) | 🧪🆓 | 由文本描述生成可编辑 的原型设计稿 |
 | [美图设计室](https://design.meitu.com/) | 🧪🆓💰 | 提供大量基于设计领域的 AI 功能，如，AI 试衣，AI 海报 ... |
 | [NameBeta](https://namebeta.com/) | 🆓💰 | 利用 AI 为你的网站选择合适的域名，该网站提供检测所选域名的当前状态（已售，可用）等信息进行分析，以及额外的域名管理服务 |
-| [Dora AI](https://www.dora.run/ai) | ✈️🆓💰 | 基于 AI 的网站原型设计网站 |
 
 ## 翻译 AI
 
@@ -483,10 +472,8 @@
 
 | 产品名称 | 相关信息 | 产品信息 |
 | - | :-: | - |
-| [硅语](https://www.guiji.ai/#/index) | 💰 | |
-| [闪剪](https://shanjian.tv/create) | 💰 | |
+| [闪剪](https://shanjian.tv/) | 💰 | |
 | [synthesia](https://www.synthesia.io) | 💰 | |
-| [腾讯智影](https://zenvideo.qq.com/) | 🆓💰 | 集数字人，文本生成音频，AI 绘画等功能的产品 |
 | [DID](https://www.d-id.com/) | 🆓💰 | 虚拟数字人制作工具 |
 | [HeyGen](https://www.heygen.com/) | ✈️🆓💰 | AI 驱动的高质量数字人平台（存在 VPN 检测和地域限制） |
 
@@ -498,9 +485,7 @@
 | [murf](https://murf.ai/) | 🆓🔓 | |
 | [resemble ai](https://www.resemble.ai/) | 💰 | |
 | [adobe podcast](https://podcast.adobe.com/) | 🧪🆓 | 语音增强功能使录音听起来就像是在专业录音室中录制的一样 |
-| [musico](https://www.musi-co.com/listen/streams) | ✈️🆓 | 生成音乐的 AI 模型 |
 | [MusicGen](https://huggingface.co/spaces/facebook/MusicGen) | ✈️🆓 | Facebook 推出的文本音乐生成模型 MusicGen |
-| [LOVO](https://lovo.ai/) | ✈️🆓💰 | 一款 AI 语音生成，文本转语音，创建自己的语音，自定义语音的工具 |
 | [Mubert](https://mubert.com/) | ✈️🆓💰 | AI 驱动的音乐生成工具，除了生成功能外，还提供了收听 AI 音乐，AI 音乐制作软件等功能 |
 | [AI Music Generator](https://xaaimusic.com/) | 🆓💰 | AI 音乐生成器 |
 
@@ -571,6 +556,7 @@
 | [DSH Studio](https://github.com/Moresyl/dsh-studio) | 🔓 | DeepSeek Harness 跨平台桌面管理器 【@[Moresyl](https://github.com/Moresyl)分享】 |
 | [WorkGround2](https://github.com/KiddPhenix/WorkGround2) | 🔓 | 本地优先（local-first）的 AI 工程工作台，Go 单二进制，把 CLI/TUI、桌面端、IM 机器人（飞书/微信/QQ）接到同一套 agent 内核 |
 | [TheoremOS](https://theoremos.top/) | 🔓🆓 | 西湖大学 WestlakeNLP 开发的开源数学研究工作台，适合用 Lean 4 做形式化证明、需要复核模型输出的读者 【@[LikC1606](https://github.com/LikC1606) 分享】|
+| AI 秒记账 | 💰 | 微信小程序。基于 AI 的多人共用记账软件 【@[wujm12138](https://github.com/wujm12138) 分享】|
 
 
 # 教程
