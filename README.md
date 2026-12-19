@@ -28,7 +28,7 @@
 **产品排序策略**：广告商工具（会注明广告商）→ 大型商业工具（如 DeepSeek）→ 其他工具按时间从上至下排列
 
 <details open>
-<summary> <b>更新记录</b> （点击收起） · 📅 2026-12-12</summary>
+<summary> <b>更新记录</b> （点击收起） · 📅 2026-12-19</summary>
 <br/>
 💡 AI Product Home
 
@@ -38,12 +38,11 @@
 
 🛠️ AI Tool
 
-- CorpusIQ：商业数据 MCP 服务器。连接 40 多个商业系统
-- Super Agent：一个常驻在线的 AI 智能体，帮你在所有电脑上调度 Claude Code 或 Codex 干活。在网页、手机、微信或 Telegram 里发需求，它把任务交给合适的机器人和电脑，做完向你汇报
-- Muffin Aurora：在线 AI 绘图和改图工具
-- Imagera：并排使用多款主流图片和视频模型，生成和编辑图片、视频，并提供配音、声音克隆和音乐生成
-- AI秒记账：微信小程序。基于 AI 的多人共用记账软件
-- 清理大量失效产品
+- 灵犀 Lyncis【有意思】：国学版MBTI网页工具，输入生日即可测出《周易》64卦中的本命卦、身份名和本命神，还能拉朋友合卦看组合
+- MomentRescue Remove Person from Photo：在线 AI 照片编辑工具， 上传 JPG/PNG/WebP 可用画笔标记并补充说明要移除的人物，生成后可前后对比检查背景补全与保留人物细节
+- OneFeedAPI：用中文查询小红书公开笔记和评论
+- OpenDive：FRE Mac AI桌面助手，可只读屏幕解释报错、录制并重放重复操作宏，并在高风险动作前暂停等待确认
+- Sammi AI Girlfriend：安卓娱乐应用，支持虚构角色的文字与语音对话、角色自定义及创意角色扮演
 
 </details>
 
@@ -84,13 +83,30 @@
       <sub>【腾讯云】智能体开发平台ADP，一站式开启智能体生产力。</sub>
     </td>
   </tr>
+    <tr>
+    <td width="50%" align="center" valign="middle" style="padding: 15px;">
+      <a href="https://go.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_055&ref=0cd55009318446e9b1c36d55474215ed" target="_blank">
+        <img src="./img/OpendesignGo.svg" width="70%" style="border-radius: 8px; display: block;">
+      </a>
+      <br>
+      <sub>OpenDesign Go 一个统一模型订阅与聚合 API 平台</sub>
+    </td>
+    <td width="50%" align="center" valign="middle" style="padding: 15px;">
+      <!-- <a href="https://curl.qcloud.com/pe0sRRQw" target="_blank">
+        <img src="./img/智能体.png" width="70%" style="border-radius: 8px; display: block;">
+      </a> -->
+      <!-- <br> -->
+      <p>赞助商</p>
+      <sub>扫码联系，严格审核，虚位以待</sub>
+      <sub>专属广告位，额外宣传</sub>
+    </td>
+  </tr>
 </table>
 
 # 🏅 精选推荐
 
 | 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
-| 赞助商 | 💰 | - 扫码联系，严格审核，虚位以待<br/>- 极速上架（仓库 + 网站）<br>- 专属广告位<br>- 额外宣传 |
 | [ChatGPT](https://openai.com/blog/chatgpt) | ✈️💰 | 推荐理由：OpenAI 推出的对话式 AI 产品，是目前全球最具影响力的 AI 应用，通用问答、写作、编程、多模态能力全面，适合作为大多数人的第一款 AI 产品<br/>⚠️ Open AI 目前有地域限制 |
 | [DeepSeek](https://www.deepseek.com/) | 🆓 | 推荐理由：深度求索（DeepSeek）自主研发的大语言模型智能助手，**免费使用**，推理与代码能力强，是国内用户低门槛体验顶尖大模型的首选 |
 | [Cursor](https://www.cursor.so/) | 🆓 | 推荐理由：基于大模型的新一代 AI 代码编辑器，具备极强的代码生成与续写能力，只需描述需求即可生成整套代码，是目前最受欢迎的 AI 编程工具之一 |
@@ -238,6 +254,8 @@
 | ------- | :------: | --- |
 | ACI.DEV | 🆓 | ACI.dev 是一款用于 AI 智能体工具使用的开源基础架构层。它能为智能体提供意图感知型访问权限（intent-aware access），并且可访问的工具数量超过 600，并具备多租户身份验证、精细权限和动态工具发现等功能 |
 | [CorpusIQ](https://www.corpusiq.io/?utm_source=github&utm_medium=referral&utm_campaign=awesome-list) | 🆓💰 | 商业数据 MCP 服务器。连接 40 多个商业系统【@[Ben-Home](https://github.com/Ben-Home) 分享】  |
+| [OneFeedAPI](https://github.com/onefeedapi/xiaohongshu-mcp) | 💰 | 用中文查询小红书公开笔记和评论
+【@[onefeedapi](https://github.com/onefeedapi) 分享】|
 
 # AI 助手
 
@@ -255,6 +273,8 @@
 | [Prism](https://openai.com/zh-Hans-CN/prism/) | 💰 | openai 原生支持 LaTeX 的免费工作空间，将 GPT‑5.2 无缝融入你的科研写作与协作流程 |
 | [openworkbuddy](https://openworkbuddy.work/) | 💰 | 本机优先、源码开放的 AI 办公工作台【@[CatCatUncle](https://github.com/CatCatUncle) 分享】 |
 | [TipKay](https://www.tipkay.com/) | 🆓 | 给一起做公众号、小红书和店铺内容的同事配好 AI 员工 |
+| [OpenDive](https://tony-sha.github.io/opendive/?lang=zh) | 🆓 | Mac AI 桌面助手，可只读屏幕解释报错、录制并重放重复操作宏，并在高风险动作前暂停等待确认【@[tony-sha](https://github.com/tony-sha) 分享】 |
+
 
 # 代码辅助
 
@@ -310,7 +330,7 @@
 | [Midjourney](https://www.midjourney.com) | ✈️🆓💰 | - | Midjourney 是一个由同名研究实验室开发的人工智能程式，可根据文本生成图像，也就是大家所说的AI绘画工具，使用者可透过Discord的机器人指令进行操作 |
 | [稿定 AI](https://www.gaoding.com/ai) | 🆓💰 | - | 稿定AI是一款国内首个基于ControlNet模型打造的AI绘画产品，是稿定科技多年深耕内容生产领域、并全面拥抱AI的阶段性重要成果 |
 | [迅捷办公 - 一键 AI 绘画](https://www.xunjiepdf.com/aihuihuapc?stzhcjx230721-589056030) | 🆓 | - | 一款本地 AI 绘画工具 |
-| [Stable diffusion](https://stablediffusionweb.com/) | ✈️🆓 | - | Stable Diffusion 是一个文本到图像的潜在扩散模型 |
+| [Yeri AI](https://yeri.ai/) | ✈️🆓 | - | Stable Diffusion 是一个文本到图像的潜在扩散模型 |
 | [Dell.E2](https://openai.com/product/dall-e-2) | ✈️💰 | DELL | DELL.E2是 Open AI，于2021年1月发布的一款基于文本到图像的生成模型 |
 | [Viz-gpt](https://www.vizgpt.ai/) | ✈️🆓🔓 | GPT | 利用 GPT 的自然语言对话生成数据可视化，这是一个 github 的开源仓库，带有 play ground 在线体验 |
 | [DragGAN](https://github.com/XingangPan/DragGAN) | ✈️🆓🔓 | - | 图像处理的开源工具，比如，你可以使用该产品来使得狗的嘴闭上 |
@@ -333,6 +353,7 @@
 | [PicYep](https://picyep.com/zh) | 🆓💰 | 多模型 | 浏览器端 AI 写真工作室，用文字或参考照片生成逼真头像、全家福、宠物写真、产品图，支持改背景/去物体/扩图和图生视频 |
 | [Muffin Aurora](https://aimg.imufeng.cn/) | 💰 | - | 在线 AI 绘图和改图工具【 @[i-mufeng](https://github.com/i-mufeng) 分享】 |
 | [Imagera](https://imagera.ai) | 💰 | - | 并排使用多款主流图片和视频模型，生成和编辑图片、视频，并提供配音、声音克隆和音乐生成【@ [alexadams6ix](https://github.com/alexadams6ix) 分享】 |
+| [MomentRescue Remove Person from Photo](https://momentrescue.com/remove-person-from-photo) | 🆓 | - | 在线 AI 照片编辑工具，上传 JPG/PNG/WebP 后可用画笔标记并补充说明要移除的人物，生成后可前后对比检查背景补全与保留人物细节【@[quven1990](https://github.com/quven1990) 分享】 |
 
 ## 色彩搭配
 
@@ -364,6 +385,8 @@
 | [AI Town](https://github.com/get-convex/ai-town) | ✈️🆓🔓 | 一个虚拟城镇，AI 角色在此居住、聊天和社交 |
 | [虚拟小镇](https://reverie.herokuapp.com/arXiv_Demo/) | ✈️🆓 | 由 AI 驱动的虚拟小镇，上面生活了 25 个智能体<br>📃[Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/pdf/2304.03442v1) |
 | [WSUP](https://wsupai.app/) | 🆓 | 免费的在线 AI 角色聊天工具：无需注册，即可在浏览器中与 AI 角色互动【@[ownland-maya](https://github.com/ownland-maya) 分享】 |
+| [灵犀 Lyncis](https://lyncis.app) | 🆓 | 国学版 MBTI 网页工具，输入生日即可测出《周易》64 卦中的本命卦、身份名和本命神，还能拉朋友合卦看组合【@[LorraineLiuNUS](https://github.com/LorraineLiuNUS) 分享】 |
+| [Sammi: AI Girlfriend](https://sammiai.app/) | 🆓💰 | Joy Fun 发布的安卓娱乐应用，支持虚构角色的文字与语音对话、角色自定义及创意角色扮演【@[lukesteveyang](https://github.com/lukesteveyang) 分享】 |
 
 # 内容创作
 
