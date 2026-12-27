@@ -28,7 +28,7 @@
 **产品排序策略**：广告商工具（会注明广告商）→ 大型商业工具（如 DeepSeek）→ 其他工具按时间从上至下排列
 
 <details open>
-<summary> <b>更新记录</b> （点击收起） · 📅 2026-12-19</summary>
+<summary> <b>更新记录</b> （点击收起） · 📅 2026-12-27</summary>
 <br/>
 💡 AI Product Home
 
@@ -38,11 +38,11 @@
 
 🛠️ AI Tool
 
-- 灵犀 Lyncis【有意思】：国学版MBTI网页工具，输入生日即可测出《周易》64卦中的本命卦、身份名和本命神，还能拉朋友合卦看组合
-- MomentRescue Remove Person from Photo：在线 AI 照片编辑工具， 上传 JPG/PNG/WebP 可用画笔标记并补充说明要移除的人物，生成后可前后对比检查背景补全与保留人物细节
-- OneFeedAPI：用中文查询小红书公开笔记和评论
-- OpenDive：FRE Mac AI桌面助手，可只读屏幕解释报错、录制并重放重复操作宏，并在高风险动作前暂停等待确认
-- Sammi AI Girlfriend：安卓娱乐应用，支持虚构角色的文字与语音对话、角色自定义及创意角色扮演
+1. The Ultimate Tenders App：供投标团队通过 Apify 的远程 MCP 服务检索公开招标信息
+2. HumanPen：基于 AI 的学术文档在线工具，支持文档改写、翻译、精简以及引用格式校正
+3. Room Meadow：基于 AI 的室内设计工具提供免费的户型绘制和付费的效果渲染
+4. 知音：贴个歌单链接，Claude 就给你的音乐口味起名锐评、按年份画成可晒唱片；连上 YouTube Music，每周还送你附推荐理由的私人电台
+5. 红鸦 AI：小红书图文创作，AI 一站式成稿
 
 </details>
 
@@ -86,7 +86,7 @@
     <tr>
     <td width="50%" align="center" valign="middle" style="padding: 15px;">
       <a href="https://go.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_055&ref=0cd55009318446e9b1c36d55474215ed" target="_blank">
-        <img src="./img/OpendesignGo.svg" width="70%" style="border-radius: 8px; display: block;">
+        <img src="./img/open_design_router.png" width="70%" style="border-radius: 8px; display: block; border: 2px solid #e5e7eb;">
       </a>
       <br>
       <sub>OpenDesign Go 一个统一模型订阅与聚合 API 平台</sub>
@@ -253,9 +253,9 @@
 | 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | ACI.DEV | 🆓 | ACI.dev 是一款用于 AI 智能体工具使用的开源基础架构层。它能为智能体提供意图感知型访问权限（intent-aware access），并且可访问的工具数量超过 600，并具备多租户身份验证、精细权限和动态工具发现等功能 |
-| [CorpusIQ](https://www.corpusiq.io/?utm_source=github&utm_medium=referral&utm_campaign=awesome-list) | 🆓💰 | 商业数据 MCP 服务器。连接 40 多个商业系统【@[Ben-Home](https://github.com/Ben-Home) 分享】  |
-| [OneFeedAPI](https://github.com/onefeedapi/xiaohongshu-mcp) | 💰 | 用中文查询小红书公开笔记和评论
-【@[onefeedapi](https://github.com/onefeedapi) 分享】|
+| [CorpusIQ](https://www.corpusiq.io/?utm_source=github&utm_medium=referral&utm_campaign=awesome-list) | 🆓💰 | 商业数据 MCP 服务器。连接 40 多个商业系统【@[Ben-Home](https://github.com/Ben-Home) 分享】|
+| [OneFeedAPI](https://github.com/onefeedapi/xiaohongshu-mcp) | 💰 | 用中文查询小红书公开笔记和评论【@[onefeedapi](https://github.com/onefeedapi) 分享】|
+| [The Ultimate Tenders App](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html) | 💰 | 供投标团队通过 Apify 的远程 MCP 服务检索公开招标信息【@[apifymcpfactory-droid](https://github.com/apifymcpfactory-droid) 分享】|
 
 # AI 助手
 
@@ -461,6 +461,8 @@
 | [Aural](https://aural-ai.com/) | 🔓🆓 | 可自托管的开源 AI 面试平台，支持语音、文字和视频面试、自适应追问、结构化评分报告、代码编辑器、白板、多语言界面与 OpenAI 兼容模型，适合面试练习、招聘筛选和团队培训【@[1146345502](https://github.com/1146345502)提供】 |
 | [ORANO](https://oranoai.com/) | 🆓💰 | 将收藏的 Reels、TikTok、YouTube 视频、文章和 PDF 整理成可搜索的摘要、要点和分步计划【@[manuvamp](https://github.com/manuvamp) 分享】 |
 | [Pagekin](https://github.com/EthanYoQ/Pagekin) | 🔓🆓 | 免费 AI 小说写作软件，面向长篇小说创作者的开源桌面软件【@[EthanYoQ](https://github.com/EthanYoQ) 分享】 |
+| [HumanPen](https://humanpen.net) | 💰 | 基于 AI 的学术文档在线工具，支持文档改写、翻译、精简以及引用格式校正【@[LWJUOLPENNCJBS](https://github.com/LWJUOLPENNCJBS) 分享】 |
+| [红鸦 AI](https://hy.ithinkai.cn/) | 💰 | 小红书图文创作，AI 一站式成稿【@[xiaoxuux](https://github.com/xiaoxuux) 分享】 |
 
 ## 智能抠图
 
@@ -478,6 +480,7 @@
 | [即时 AI](https://js.design/ai-upcoming) | 🧪🆓 | 由文本描述生成可编辑 的原型设计稿 |
 | [美图设计室](https://design.meitu.com/) | 🧪🆓💰 | 提供大量基于设计领域的 AI 功能，如，AI 试衣，AI 海报 ... |
 | [NameBeta](https://namebeta.com/) | 🆓💰 | 利用 AI 为你的网站选择合适的域名，该网站提供检测所选域名的当前状态（已售，可用）等信息进行分析，以及额外的域名管理服务 |
+| [Room Meadow](https://roommeadow.com/) | 🆓💰 | 基于 AI 的室内设计工具提供免费的户型绘制和付费的效果渲染【@[kevinwowo](https://github.com/kevinwowo) 分享】 |
 
 ## 翻译 AI
 
@@ -511,6 +514,7 @@
 | [MusicGen](https://huggingface.co/spaces/facebook/MusicGen) | ✈️🆓 | Facebook 推出的文本音乐生成模型 MusicGen |
 | [Mubert](https://mubert.com/) | ✈️🆓💰 | AI 驱动的音乐生成工具，除了生成功能外，还提供了收听 AI 音乐，AI 音乐制作软件等功能 |
 | [AI Music Generator](https://xaaimusic.com/) | 🆓💰 | AI 音乐生成器 |
+| [知音](https://zhiyin.billpwchan.art/card?ref=aiproducthome) | 🆓🔓 | 贴个歌单链接，Claude 就给你的音乐口味起名锐评、按年份画成可晒唱片；连上 YouTube Music，每周还送你附推荐理由的私人电台【@[billpwchan](https://github.com/billpwchan)】分享 |
 
 ## 换脸
 
@@ -518,7 +522,7 @@
 | - | :-: | - |
 | [deepswap](https://www.deepswap.ai/) | 💰 | |
 | [faceswap](https://faceswap.dev/) | 🆓 | |
-| [LiveFaceSwap](https://livefaceswap.ai/zh) | 💰 | 实时 AI 换脸产品，提供网页端和 Win 客户端，适用于直播，会议等场景【@[cabbagehao](https://github.com/cabbagehao)】 |
+| [LiveFaceSwap](https://livefaceswap.ai/zh) | 💰 | 实时 AI 换脸产品，提供网页端和 Win 客户端，适用于直播，会议等场景【@[cabbagehao](https://github.com/cabbagehao)】分享 |
 
 # 金融理财
 
@@ -580,6 +584,7 @@
 | [WorkGround2](https://github.com/KiddPhenix/WorkGround2) | 🔓 | 本地优先（local-first）的 AI 工程工作台，Go 单二进制，把 CLI/TUI、桌面端、IM 机器人（飞书/微信/QQ）接到同一套 agent 内核 |
 | [TheoremOS](https://theoremos.top/) | 🔓🆓 | 西湖大学 WestlakeNLP 开发的开源数学研究工作台，适合用 Lean 4 做形式化证明、需要复核模型输出的读者 【@[LikC1606](https://github.com/LikC1606) 分享】|
 | AI 秒记账 | 💰 | 微信小程序。基于 AI 的多人共用记账软件 【@[wujm12138](https://github.com/wujm12138) 分享】|
+| [Apidly Cloud](https://apidly.com/) | 💰 | 面向 AI 工作的托管 GPU 云服务器 【@[idimetrix](https://github.com/idimetrix) 分享】|
 
 
 # 教程
