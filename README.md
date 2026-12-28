@@ -150,6 +150,7 @@
 | 产品名称 | 相关信息 | 产品信息 |
 | ------- | :------: | --- |
 | [苏哲AI](https://suzhe.ai/?utm_source=aiproducthome&utm_medium=listing) | 💰 | 面向简中用户的 AI 会员开通平台，提供 ChatGPT、Gemini、Super Duolingo 等会员【@[xinyanghu7](https://github.com/xinyanghu7) 分享】 |
+| [欧安AI充值](https://oachong.com/) | 💰 | ChatGPT Plus/Pro 本人账号开通（Plus ¥139/月起）与 Codex 点数，支付宝、微信付款，无需海外信用卡；站内有免费订阅计算器【商家自荐】 |
 
 # 搜索引擎
 
