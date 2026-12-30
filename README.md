@@ -571,6 +571,7 @@
 | [AI 导航](https://ai.dreamthere.cn/) | 🆓 | 一个 AI 工具导航网站 |
 | [ToolAI](https://toolai.io/zh/) | 🆓 | 一个 AI 工具导航网站 |
 | [AIbase](https://top.aibase.com/) | 🆓 | 一个 AI 工具导航网站，网站精美 |
+| [山羊胡导航 58q8](https://www.58q8.com/compare?utm_source=aiproducthome&utm_medium=referral&utm_campaign=batch1) | 🆓 | AI 工具选型站（站方自荐）：付费前先核免费额度、水印、商用与国内直连——30 条工具逐字段深核验（其中 10 款国内直连已核验）、24 个场景工作流、16 维并排对比不打分【[@xujinlong76-star](https://github.com/xujinlong76-star) 分享】 |
 | [GPT3DEMO](https://gpt3demo.com/) | ✈️🆓 | 提供大量 AI 技术的应用场景和技术案例 |
 | [策引](https://www.myinvestpilot.com/) | 💰 | 基于 ChatGPT 的投资助手 |
 | [News mini malist](https://www.newsminimalist.com/) | 🆓 | 使用 AI 对新闻进行排名聚合 |
